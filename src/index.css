@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* 隱藏全景圖偵錯模式的十字標，但保留 Console 座標輸出 */
+.pnlm-hot-spot-debug-indicator {
+  display: none !important;
+}
